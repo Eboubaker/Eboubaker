@@ -2,7 +2,7 @@ I'm a passionate Software Developer from Algeria.
 
 **About me**
 - ❤️ I like building challenging and innovative softwares.
-- 📫 Send me a hello email eboubakkar@gmail.com
+- 📫 Send me a hello email ******@gmail.com
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Eboubaker&label=Profile%20views&color=0e75b6&style=flat" alt="Eboubaker" /> </p>
 
